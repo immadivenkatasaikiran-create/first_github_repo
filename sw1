@@ -1,0 +1,4 @@
+vlan 100
+ name marketing
+vlan 200
+ name sales
