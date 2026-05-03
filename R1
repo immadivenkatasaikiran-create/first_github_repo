@@ -2,3 +2,5 @@ router ospf 1
  network 10.0.0.0
 router bgp 100
  network 192.168.10.0
+router eigrp 1
+ network 10.0.0.0
